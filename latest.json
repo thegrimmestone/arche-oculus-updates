@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.15",
-  "version": "1.0.15",
-  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.15.zip",
-  "checksum": "9ee2c98551ee2fde9a504882e784a55076a142c27ef4eab71c04135c08ac3651",
+  "bundleId": "1.0.16",
+  "version": "1.0.16",
+  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.16.zip",
+  "checksum": "c850294bf56211fc745a8c38da9cc13d49e050f88af0a83c6384973088df675a",
   "minAppVersion": "1.0",
-  "notes": "Live viewer: hide empty Transcendent boxes. New Weapon Registry page. Transcendent rust #BE5335, gold Ultimate pill"
+  "notes": "Rarity pill for every weapon: Transcendent rust, Ultimate gold, Rare purple, Common sky blue"
 }
