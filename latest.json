@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.11",
-  "version": "1.0.11",
-  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.11.zip",
-  "checksum": "da310eb4f4f5c92914542ea8b62898e1b2610cc34766e57198c6d49ad078d890",
+  "bundleId": "1.0.12",
+  "version": "1.0.12",
+  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.12.zip",
+  "checksum": "bb4150a12f5cf7ffadbdd86ff515c0c68e63930955233b20375401312dceb998",
   "minAppVersion": "1.0",
-  "notes": "Arche Tuning shows tuning points used, not node count"
+  "notes": "Extreme HP conversion now multiplied like the game does, fixing Max HP"
 }
