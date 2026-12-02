@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.10",
-  "version": "1.0.10",
-  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.10.zip",
-  "checksum": "279161296f0d0c9002738a54815c77e41885f7ceec26f0e4293c6940cb3f7e36",
+  "bundleId": "1.0.11",
+  "version": "1.0.11",
+  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.11.zip",
+  "checksum": "da310eb4f4f5c92914542ea8b62898e1b2610cc34766e57198c6d49ad078d890",
   "minAppVersion": "1.0",
-  "notes": "Arche Tuning bonuses in effective stats, hero text walls removed"
+  "notes": "Arche Tuning shows tuning points used, not node count"
 }
