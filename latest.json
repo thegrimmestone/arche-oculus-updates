@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.8",
-  "version": "1.0.8",
-  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.8.zip",
-  "checksum": "7ca1d92d4a8d9c354b01e8fa4345dbc6aa004fd9e5a9c1417241d51b46ab19f0",
+  "bundleId": "1.0.9",
+  "version": "1.0.9",
+  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.9.zip",
+  "checksum": "d1eff506858e85753756e9f8562fa9e9778f57e2e910825c445e260da37eb05a",
   "minAppVersion": "1.0",
-  "notes": "Trigger module also no longer duplicated in the Modules list"
+  "notes": "Reactor + external bonuses in effective stats, new Ability stats dropdown, module level-mapping fix"
 }
