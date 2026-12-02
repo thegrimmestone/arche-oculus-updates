@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.7",
-  "version": "1.0.7",
-  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.7.zip",
-  "checksum": "7d1f4bf5098d98f3dc23ca1e404639f95044cf34e853d5480de7631a579dc004",
+  "bundleId": "1.0.8",
+  "version": "1.0.8",
+  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.8.zip",
+  "checksum": "7ca1d92d4a8d9c354b01e8fa4345dbc6aa004fd9e5a9c1417241d51b46ab19f0",
   "minAppVersion": "1.0",
-  "notes": "Effective stats after modules in the hero + Transcendent/Ancestor modules no longer duplicated in the list"
+  "notes": "Trigger module also no longer duplicated in the Modules list"
 }
