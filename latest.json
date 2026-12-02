@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.12",
-  "version": "1.0.12",
-  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.12.zip",
-  "checksum": "bb4150a12f5cf7ffadbdd86ff515c0c68e63930955233b20375401312dceb998",
+  "bundleId": "1.0.13",
+  "version": "1.0.13",
+  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.13.zip",
+  "checksum": "863612d1055e9993236d3034f82b5a152d7cc45dfe737a98eaea81a299e26354",
   "minAppVersion": "1.0",
-  "notes": "Extreme HP conversion now multiplied like the game does, fixing Max HP"
+  "notes": "Transcendent weapon ability descriptions color-coded by trait"
 }
