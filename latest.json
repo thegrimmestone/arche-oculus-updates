@@ -1,0 +1,8 @@
+{
+  "bundleId": "1.0.6",
+  "version": "1.0.6",
+  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.6.zip",
+  "checksum": "fff7f57232a1d08c20a357db32c55398f8696e3a427eeb3327d14a6d08b6be5d",
+  "minAppVersion": "1.0",
+  "notes": "External Components redesign: dropdowns with nested bullets, Set bonuses section"
+}
