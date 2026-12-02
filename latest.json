@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.18",
-  "version": "1.0.18",
-  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.18.zip",
-  "checksum": "7c4ca4f1146da5c7ecc28203a640a33e8c2da1d254e884807af1f60c0a764242",
+  "bundleId": "1.0.19",
+  "version": "1.0.19",
+  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.19.zip",
+  "checksum": "eb1b4b4baed82e93cc913f72ceb04830208071a69d9465384c3b984955ea17bf",
   "minAppVersion": "1.0",
-  "notes": "Theme picker icons: Black dot is black, White dot is white"
+  "notes": "Dim backgrounds: theme wash on general cards, rarity wash on weapon cards. Black grey darkened to #969ca4"
 }
