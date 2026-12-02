@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.9",
-  "version": "1.0.9",
-  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.9.zip",
-  "checksum": "d1eff506858e85753756e9f8562fa9e9778f57e2e910825c445e260da37eb05a",
+  "bundleId": "1.0.10",
+  "version": "1.0.10",
+  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.10.zip",
+  "checksum": "279161296f0d0c9002738a54815c77e41885f7ceec26f0e4293c6940cb3f7e36",
   "minAppVersion": "1.0",
-  "notes": "Reactor + external bonuses in effective stats, new Ability stats dropdown, module level-mapping fix"
+  "notes": "Arche Tuning bonuses in effective stats, hero text walls removed"
 }
