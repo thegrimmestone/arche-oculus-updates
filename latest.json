@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.19",
-  "version": "1.0.19",
-  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.19.zip",
-  "checksum": "eb1b4b4baed82e93cc913f72ceb04830208071a69d9465384c3b984955ea17bf",
+  "bundleId": "1.0.20",
+  "version": "1.0.20",
+  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.20.zip",
+  "checksum": "4878b1329592db40f675979408c33fb7cd90db9a26e2e0db0056dd501dfa4ceb",
   "minAppVersion": "1.0",
-  "notes": "Dim backgrounds: theme wash on general cards, rarity wash on weapon cards. Black grey darkened to #969ca4"
+  "notes": "Crystal theme names: Almandine, Rutile, Xantic, Malachite, Apatite, Cerulean, Iolite, Amethyst, Rose Quartz, Obsidian, Pearl. Colour tweaks: Rutile darker, Iolite more intense, Apatite teal, Malachite neon green"
 }
