@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.14",
-  "version": "1.0.14",
-  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.14.zip",
-  "checksum": "6dbfbb37def886954d327399f9d3855621eb1c17e8d1f2967be10784bb5089d5",
+  "bundleId": "1.0.15",
+  "version": "1.0.15",
+  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.15.zip",
+  "checksum": "9ee2c98551ee2fde9a504882e784a55076a142c27ef4eab71c04135c08ac3651",
   "minAppVersion": "1.0",
-  "notes": "Arche Tuning totals show additive/multiplicative and percent signs"
+  "notes": "Live viewer: hide empty Transcendent boxes. New Weapon Registry page. Transcendent rust #BE5335, gold Ultimate pill"
 }
