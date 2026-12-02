@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.16",
-  "version": "1.0.16",
-  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.16.zip",
-  "checksum": "b98f1aa18c99c08f7897712403592d0bf7eaf5a7b159b86ec4094fb5c9a3482b",
+  "bundleId": "1.0.17",
+  "version": "1.0.17",
+  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.17.zip",
+  "checksum": "2b16e6678df91ece21445043ebf462e8244787898d07c4ec72cea9060df37e6d",
   "minAppVersion": "1.0",
-  "notes": "Rarity pill for every weapon + rarity-colored card outline: Transcendent rust, Ultimate gold, Rare purple, Common sky blue"
+  "notes": "11 preset dark themes in Settings: Red Orange Yellow Green Cyan Blue Indigo Purple Pink Black White"
 }
