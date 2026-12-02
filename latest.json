@@ -2,7 +2,7 @@
   "bundleId": "1.0.17",
   "version": "1.0.17",
   "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.17.zip",
-  "checksum": "2b16e6678df91ece21445043ebf462e8244787898d07c4ec72cea9060df37e6d",
+  "checksum": "8a4479f178416bd4e34c5fa09d82b74cae55672015f0b1aba7646090605c246c",
   "minAppVersion": "1.0",
-  "notes": "11 preset dark themes in Settings: Red Orange Yellow Green Cyan Blue Indigo Purple Pink Black White"
+  "notes": "11 preset dark themes in Settings, default Black gothic theme"
 }
