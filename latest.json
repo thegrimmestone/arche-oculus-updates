@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.23",
-  "version": "1.0.23",
-  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.23.zip",
-  "checksum": "100b1a896e9b5f7c1b224fcb96b50a1663482438268182fbd4a480aa86e3aeab",
+  "bundleId": "1.0.24",
+  "version": "1.0.24",
+  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.24.zip",
+  "checksum": "276cebb08492532aa6d0119e5c034a2f5f601323bcb9b1bcd4ee56f3534fc530",
   "minAppVersion": "1.0",
-  "notes": "DPS from effective weapon stats (mods + cores); full module repository (998 modules, Ancestor excluded); equipped mod effects shown"
+  "notes": "Left-side navigation drawer (Settings pinned at bottom); exotic mod function text (MP Collector, Trigger, Shield Charge); one modifier per line; per-mod collapsible rows, all closed by default"
 }
