@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.24",
-  "version": "1.0.24",
-  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.24.zip",
-  "checksum": "276cebb08492532aa6d0119e5c034a2f5f601323bcb9b1bcd4ee56f3534fc530",
+  "bundleId": "1.0.25",
+  "version": "1.0.25",
+  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.25.zip",
+  "checksum": "811d7afcac1288ad6457b17e3b1945385e2e79a00b123adecf4085f80b8a84a3",
   "minAppVersion": "1.0",
-  "notes": "Left-side navigation drawer (Settings pinned at bottom); exotic mod function text (MP Collector, Trigger, Shield Charge); one modifier per line; per-mod collapsible rows, all closed by default"
+  "notes": "Watched tag shown only on the Settings page (removed from drawer, hero, top bar)"
 }
