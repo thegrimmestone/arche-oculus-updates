@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.25",
-  "version": "1.0.25",
-  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.25.zip",
-  "checksum": "811d7afcac1288ad6457b17e3b1945385e2e79a00b123adecf4085f80b8a84a3",
+  "bundleId": "1.0.26",
+  "version": "1.0.26",
+  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.26.zip",
+  "checksum": "7b7f74a07824453b46e094e7d4f10976fc98e618241b75aac5187c4e540041c6",
   "minAppVersion": "1.0",
-  "notes": "Watched tag shown only on the Settings page (removed from drawer, hero, top bar)"
+  "notes": "Shadow DPS fix: corrected crit term (1 + rate x (damage - 1)); Additional Attack Chance pools from core + intrinsic, not modules; Crit Damage Add is flat"
 }
