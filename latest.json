@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.22",
-  "version": "1.0.22",
-  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.22.zip",
-  "checksum": "eba088ab94e5c3fbe8ad40e612da852a2691bd6cff7dea0d01992dd79a5f510b",
+  "bundleId": "1.0.23",
+  "version": "1.0.23",
+  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.23.zip",
+  "checksum": "100b1a896e9b5f7c1b224fcb96b50a1663482438268182fbd4a480aa86e3aeab",
   "minAppVersion": "1.0",
-  "notes": "Registry saves weapon mods and slot, 3-box Transcendent split, registry sorting, weapon DPS, thousand separators"
+  "notes": "DPS from effective weapon stats (mods + cores); full module repository (998 modules, Ancestor excluded); equipped mod effects shown"
 }
