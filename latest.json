@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.21",
-  "version": "1.0.21",
-  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.21.zip",
-  "checksum": "de259b98a666827fc744fd59df80f83448c9332caee0e1bff9c11b913a555d49",
+  "bundleId": "1.0.22",
+  "version": "1.0.22",
+  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.22.zip",
+  "checksum": "eba088ab94e5c3fbe8ad40e612da852a2691bd6cff7dea0d01992dd79a5f510b",
   "minAppVersion": "1.0",
-  "notes": "Registry shows weapon descriptions like Live; weapon cores dropdown; mods as dropdowns everywhere; theme grid two columns"
+  "notes": "Registry saves weapon mods and slot, 3-box Transcendent split, registry sorting, weapon DPS, thousand separators"
 }
