@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.20",
-  "version": "1.0.20",
-  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.20.zip",
-  "checksum": "4878b1329592db40f675979408c33fb7cd90db9a26e2e0db0056dd501dfa4ceb",
+  "bundleId": "1.0.21",
+  "version": "1.0.21",
+  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.21.zip",
+  "checksum": "de259b98a666827fc744fd59df80f83448c9332caee0e1bff9c11b913a555d49",
   "minAppVersion": "1.0",
-  "notes": "Crystal theme names: Almandine, Rutile, Xantic, Malachite, Apatite, Cerulean, Iolite, Amethyst, Rose Quartz, Obsidian, Pearl. Colour tweaks: Rutile darker, Iolite more intense, Apatite teal, Malachite neon green"
+  "notes": "Registry shows weapon descriptions like Live; weapon cores dropdown; mods as dropdowns everywhere; theme grid two columns"
 }
