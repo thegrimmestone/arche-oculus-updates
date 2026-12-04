@@ -1,0 +1,8 @@
+{
+  "bundleId": "1.0.27",
+  "version": "1.0.27",
+  "url": "https://thegrimmestone.github.io/arche-oculus-updates/bundles/1.0.27.zip",
+  "checksum": "6ee1133699c48b12d8f33dfa87153480c50e85be71cb69dd7439020d96a53e23",
+  "minAppVersion": "1.0",
+  "notes": "DPS: guide-formula firearm DPS (sustain, Net RPM, /1.087) + Shadow model; Sparky within ~5.5% pending Built-Riven sync"
+}
